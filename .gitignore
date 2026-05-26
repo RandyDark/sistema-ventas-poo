@@ -1,0 +1,12 @@
+# Excluir carpetas de compilación de NetBeans
+build/
+dist/
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.mtj.tmp/
+
+# Archivos de sistema del sistema operativo
+Thumbs.db
+Desktop.ini
